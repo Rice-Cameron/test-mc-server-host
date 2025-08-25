@@ -1,0 +1,1 @@
+- setup this website to test locally without actually setting up purchaces
